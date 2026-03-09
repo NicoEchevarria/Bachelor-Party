@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brandon's Bachelor Weekend</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#1f2a1f;
+color:white;
+}
+
+header{
+background:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+background-size:cover;
+background-position:center;
+padding:120px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:20px;
+}
+
+section{
+padding:40px 20px;
+max-width:900px;
+margin:auto;
+}
+
+h2{
+border-bottom:2px solid #4CAF50;
+padding-bottom:10px;
+}
+
+.guests{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:10px;
+margin-top:20px;
+}
+
+.card{
+background:#2e3d2e;
+padding:10px;
+border-radius:8px;
+text-align:center;
+}
+
+.button{
+display:inline-block;
+padding:12px 20px;
+margin-top:10px;
+background:#4CAF50;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#121a12;
+}
+
+.countdown{
+font-size:28px;
+margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Brandon's Bachelor Weekend 🌲</h1>
+<p>Shenandoah National Park</p>
+<p>August 13–16, 2026</p>
+<div class="countdown" id="countdown"></div>
+</header>
+
+<section>
+<h2>🏠 Cabin</h2>
+
+<p>We're staying in a mountain cabin near Shenandoah National Park.</p>
+
+<a class="button" href="https://www.airbnb.com/rooms/1296751406113933721?unique_share_id=45916302-e982-4d04-8e9d-c751fa87742d&viralityEntryPoint=1&s=76" target="_blank">
+View Airbnb
+</a>
+
+</section>
+
+<section>
+<h2>📅 Weekend Plan</h2>
+
+<p>Schedule coming soon. Expect:</p>
+
+<ul>
+<li>Hiking Shenandoah trails</li>
+<li>Cabin drinking games</li>
+<li>Grilling and fire pit</li>
+<li>Exploring the park</li>
+<li>Celebrating Brandon 🍻</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>👥 Crew</h2>
+
+<div class="guests">
+
+<div class="card">Brandon (Groom)</div>
+<div class="card">Nico (Best Man)</div>
+<div class="card">Randall</div>
+<div class="card">Jason</div>
+<div class="card">Fontana</div>
+<div class="card">Ryan</div>
+<div class="card">Corey</div>
+<div class="card">Colby</div>
+<div class="card">Sean</div>
+<div class="card">Chin</div>
+<div class="card">Joey</div>
+<div class="card">Christian</div>
+<div class="card">Pat</div>
+<div class="card">Mikey</div>
+<div class="card">Zach</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>🎒 What To Bring</h2>
+
+<ul>
+<li>Hiking shoes</li>
+<li>Outdoor clothes</li>
+<li>Beer of choice</li>
+<li>Swim trunks (if hot tub)</li>
+<li>Good vibes</li>
+</ul>
+
+</section>
+
+<footer>
+<p>Shenandoah Bachelor Party 2026 🌲</p>
+</footer>
+
+<script>
+
+const tripDate = new Date("Aug 13, 2026 16:00:00").getTime();
+
+const countdown = setInterval(function() {
+
+const now = new Date().getTime();
+const distance = tripDate - now;
+
+const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+
+document.getElementById("countdown").innerHTML =
+days + " days until the trip";
+
+}, 1000);
+
+</script>
+
+</body>
+</html>
